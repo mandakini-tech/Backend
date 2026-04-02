@@ -1,0 +1,54 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body,html,
+#root{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.create-post-container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.create-post-section form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 400px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px; 
+}
+.create-post-section input, .create-post-section textarea{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.create-post-section button{
+    padding: 10px;  
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;   
+    cursor: pointer;
+}
+.feed-section{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.post-card img{
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+.post-card h3{
+    margin-bottom: 10px;
+}
